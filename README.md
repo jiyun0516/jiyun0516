@@ -4,9 +4,7 @@
   - Issued: December 2026
   - Expires: December 2029
 
-<img width="600" height="600" alt="aws-certified-solutions-architect-associate" src="https://github.com/user-attachments/assets/1b422170-1725-4a69-a0cb-ffdd069565b2" />
-
-<img src="기존 이미지 주소" width="120">
+<img width="120" alt="AWS SAA" src="https://github.com/user-attachments/assets/1b422170-1725-4a69-a0cb-ffdd069565b2" />
 
 <!--
 **jiyun0516/jiyun0516** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
